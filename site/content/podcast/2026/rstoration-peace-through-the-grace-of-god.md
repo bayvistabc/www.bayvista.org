@@ -1,5 +1,5 @@
 ---
-title: Rstoration Peace Through the Grace of God
+title: Restoration Peace Through the Grace of God
 date: 2026-12-07 07:00:00
 categories:
 - Audio
